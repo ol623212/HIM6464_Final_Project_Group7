@@ -17,6 +17,7 @@ This project evaluates breast cancer screening performance among rural and urban
 
 /data
   -Breast cancer dataset
+  
   -Data dictionary
 
 /code
@@ -24,11 +25,26 @@ This project evaluates breast cancer screening performance among rural and urban
 
 /output
   -HTML reports
+  
   -Graphs
+  
   -Tables
+  
   -SAS logs
 
 /final_report 
   -Final report
+  
   -Executive recommendation
+  
   -AI evaluation materials 
+
+# Major Findings: 
+
+  -Rural screening completion rate: 70.6%
+
+  -Urban screening completion rate: 79.4%
+
+  -Significant rural-urban disparity observed
+
+  -Adjusted odds ratio for rural residence: 0.593
