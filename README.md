@@ -16,14 +16,17 @@ This project evaluates breast cancer screening performance among rural and urban
 # Repository Structure
 
 /data
+  
   -Breast cancer dataset
   
   -Data dictionary
 
 /code
+  
   -SAS analysis programs
 
 /output
+  
   -HTML reports
   
   -Graphs
@@ -32,7 +35,8 @@ This project evaluates breast cancer screening performance among rural and urban
   
   -SAS logs
 
-/final_report 
+/final_report
+  
   -Final report
   
   -Executive recommendation
