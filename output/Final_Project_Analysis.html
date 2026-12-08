@@ -1,0 +1,2740 @@
+<html>
+<meta charset="UTF-8">
+<style>
+body { 
+font-family: 'Lato', sans-serif !important;
+font-size: 14px!important;
+color: #353535;
+background-color: #f0f1f2;
+background: #f0f1f2;
+}
+</style>
+<title>
+Program Summary - Final_Project_Analysis.sas
+</title>
+<body>
+<center>
+<h3>
+Program Summary - Final_Project_Analysis.sas</center>
+<p><hr>
+<h3>Execution Environment</h3>
+<table border=0>
+<tr><td nowrap>Author:</td><td nowrap>u64551227</td></tr><tr><td nowrap>File:</td><td nowrap>/home/u64551227/Final_Project/code/Final_Project_Analysis.sas</td></tr><tr><td nowrap>SAS Platform:</td><td nowrap>Linux LIN X64 5.14.0-741.22.1.el9_9.x86_64</td></tr><tr><td nowrap>SAS Host:</td><td nowrap>ODAWS01-USW2.ODA.SAS.COM</td></tr><tr><td nowrap>SAS Version:</td><td nowrap>9.04.01M9P06052025</td></tr><tr><td nowrap>SAS Locale:</td><td nowrap>en_US</td></tr><tr><td nowrap>Submission Time:</td><td nowrap>12/7/2026, 6:00:22 PM</td></tr><tr><td nowrap>Browser Host:</td><td nowrap>73.104.36.198</td></tr><tr><td nowrap>User Agent:</td><td>Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36</td></tr><tr><td nowrap>Application Server:</td><td nowrap>ODAMID00-USW2.ODA.SAS.COM</td></tr>
+</table>
+</h3></center>
+<p><hr></hr>
+<link media="all" rel="stylesheet" href="https://odamid-usw2.oda.sas.com/SASStudio/proxy/3080301.6.0.20260424100907_f0dms383p/resources/js/studio/themes/corporate/sce.css" /><div>
+<h3>Code: Final_Project_Analysis.sas</h3>
+<div style="width: 3529.95px; height: 2688.16px;"><div tabindex="-1" role="application" class="textview sce sce-sas _textviewDOMReady" style="position: relative; overflow: hidden; width: 100%; height: 100%; text-size-adjust: 100%; line-height: normal;"><div class="textviewLeftRuler" tabindex="-1" aria-hidden="true" style="overflow: hidden; user-select: none; position: absolute; top: 0px; bottom: 0px; cursor: default; display: none;"></div><div class="textviewScroll" tabindex="-1" style="position: absolute; inset: 0px; border-width: 0px; margin: 0px; outline: none; background: transparent; overflow: hidden scroll;"><div style="margin: 0px; border-width: 0px; padding: 0px; height: 2664.17px; width: 1027.02px;"></div></div><div class="textviewRightRuler" tabindex="-1" aria-hidden="true" style="overflow: hidden; user-select: none; position: absolute; top: 0px; bottom: 0px; cursor: default; display: none; right: 0px;"></div><div class="textviewInnerRightRuler" tabindex="-1" aria-hidden="true" style="overflow: hidden; user-select: none; position: absolute; top: 0px; bottom: 0px; cursor: default; display: none; z-index: 1; right: 8px;"></div><div class="textviewMarginRuler" tabindex="-1" aria-hidden="true" style="overflow: hidden; user-select: none; position: absolute; top: 0px; bottom: 0px; cursor: default; display: none; z-index: 4; left: 1.99219px;"></div><div style="position: absolute; overflow: hidden; margin: 0px; border-width: 0px; padding: 0px; background: transparent; inset: 0px 8px -4.00262px 0px;"><div style="position: absolute; height: 1px; top: -1000px; background: transparent; width: 1027.02px;"></div><div class="textviewContent" tabindex="0" spellcheck="false" contenteditable="true" style="position: absolute; border-width: 0px; margin: 0px; padding: 0px; outline: none; z-index: 1; user-select: text; white-space: pre; overflow-wrap: normal; tab-size: 4; left: 1.99219px; top: 3.99741px; width: 1027.02px; height: 0.0052108px;"><div><span class="keyword">libname</span><span class="text"> final </span><span class="string">"/home/u64551227/Final_Project/data"</span><span class="sep">;</span><span> </span></div><div><span> </span></div></div><div class="textviewSelectionUnfocused" style="position: absolute; border-width: 0px; margin: 0px; padding: 0px; outline: none; width: 0px; height: 0px; z-index: 0; visibility: visible;"></div><div class="textviewSelectionUnfocused" style="position: absolute; border-width: 0px; margin: 0px; padding: 0px; outline: none; width: 0px; height: 0px; z-index: 0;"></div><div class="textviewSelectionUnfocused" style="position: absolute; border-width: 0px; margin: 0px; padding: 0px; outline: none; width: 0px; height: 0px; z-index: 0;"></div></div></div></div></div>
+<div>
+<hr><h3>Log: Final_Project_Analysis.sas</h3>
+<style>
+.sasError{color:red}
+.sasMessage{color:#000}
+.sasWarning{color:#008000}
+.sasSource{color:#000}
+.sasNote{color:#00f}
+</style><p>Notes (28)</p>
+<div {'style':display:none;height:0px'}="" charset="UTF-8"></div><div {'style':display:none;height:0px'}="" rel="stylesheet" href="./log.css"></div><style rel="stylesheet">.sasError {color: red;}.sasMessage{color:#000000;}.sasWarning{color:green;}.sasSource{color:#000000;}.sasNote {color:blue;}</style><div {'style':display:none;height:0px'}log:final_project_analysis.sas<="" div=""><pre class="sasLog" id="pre_sasLog_87111" style="background-color:transparent; -webkit-user-select: text; -webkit-user-modify: read-only;-webkit-touch-callout: default;border-top-width: 0px;border-bottom-width: 0px"><div><div class="sasSource"> </div><div class="sasSource"> 1          OPTIONS NONOTES NOSTIMER NOSOURCE NOSYNTAXCHECK;</div><div class="sasNote" id="sasLogNote1_1796684421881"> NOTE: ODS statements in the SAS Studio environment may disable some output features.</div><div class="sasSource"> 69         </div><div class="sasSource"> 70         libname final "/home/u64551227/Final_Project/data";</div><div class="sasNote" id="sasLogNote2_1796684421881"> NOTE: Libref FINAL was successfully assigned as follows: </div><div class="sasNote">       Engine:        V9 </div><div class="sasNote">       Physical Name: /home/u64551227/Final_Project/data</div><div class="sasSource"> 71         </div><div class="sasSource"> 72         ods graphics on;</div><div class="sasSource"> 73         </div><div class="sasSource"> 74         ods html</div><div class="sasSource"> 75         path="/home/u64551227/Final_Project/output"</div><div class="sasSource"> 76         file="Final_Project_Report.html"</div><div class="sasSource"> 77         style=htmlblue;</div><div class="sasNote" id="sasLogNote3_1796684421881"> NOTE: Writing HTML Body file: Final_Project_Report.html</div><div class="sasSource"> 78         </div><div class="sasSource"> 79         ods text= "Research Question:";</div><div class="sasSource"> 80         </div><div class="sasSource"> 81         ods text=</div><div class="sasSource"> 82         "Are rural patients less likely than urban patients to be up-to-date on breast cancer screening after adjusting for age,</div><div class="sasSource"> 82       ! insurance type, annual wellness visit completion, primary care provider assignment, reminder status, and no-show</div><div class="sasSource"> 82       ! history?";</div><div class="sasSource"> 83         ods text=</div><div class="sasSource"> 84         "Hypothesis:</div><div class="sasSource"> 85         Rural patients will have lower odds of being up-to-date on breast cancer screening compared with urban patients.";</div><div class="sasSource"> 86         ods text=</div><div class="sasSource"> 87         "Methods:";</div><div class="sasSource"> 88         </div><div class="sasSource"> 89         ods text=</div><div class="sasSource"> 90         "This analysis included 500 patients aged 40 to 74 years. The primary outcome was Up_To_Date_Screening. The primary</div><div class="sasSource"> 90       ! predictor was Rural_Urban residence status. Descriptive statistics, chi-square testing, crude logistic regression, and</div><div class="sasSource"> 90       ! adjusted logistic regression were performed.";</div><div class="sasSource"> 91         </div><div class="sasSource"> 92         title1 "Table 1. Study Population Characteristics";</div><div class="sasSource"> 93         proc freq data=final."DATA.BC"n;</div><div class="sasNote" id="sasLogNote4_1796684421881"> NOTE: Data file FINAL.'DATA.BC'.DATA is in a format that is native to another host, or the file encoding does not match the session </div><div class="sasNote">       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce </div><div class="sasNote">       performance.</div><div class="sasSource"> 94         </div><div class="sasSource"> 95         tables</div><div class="sasSource"> 96         </div><div class="sasSource"> 97         race_ethnicity</div><div class="sasSource"> 98         insurance</div><div class="sasSource"> 99         rural_urban</div><div class="sasSource"> 100        annual_wellness_visit</div><div class="sasSource"> 101        no_show_history</div><div class="sasSource"> 102        pcp_assigned</div><div class="sasSource"> 103        reminder_sent</div><div class="sasSource"> 104        up_to_date_screening;</div><div class="sasSource"> 105        </div><div class="sasSource"> 106        run;</div><div class="sasNote"> </div><div class="sasNote" id="sasLogNote5_1796684421881"> NOTE: There were 500 observations read from the data set FINAL.'DATA.BC'n.</div><div class="sasNote" id="sasLogNote6_1796684421881"> NOTE: PROCEDURE FREQ used (Total process time):</div><div class="sasNote">       real time           0.06 seconds</div><div class="sasNote">       user cpu time       0.06 seconds</div><div class="sasNote">       system cpu time     0.00 seconds</div><div class="sasNote">       memory              2708.03k</div><div class="sasNote">       OS Memory           31396.00k</div><div class="sasNote">       Timestamp           12/07/2026 11:00:22 PM</div><div class="sasNote">       Step Count                        130  Switch Count  2</div><div class="sasNote">       Page Faults                       0</div><div class="sasNote">       Page Reclaims                     447</div><div class="sasNote">       Page Swaps                        0</div><div class="sasNote">       Voluntary Context Switches        18</div><div class="sasNote">       Involuntary Context Switches      0</div><div class="sasNote">       Block Input Operations            0</div><div class="sasNote">       Block Output Operations           632</div><div class="sasNote">       </div><div class="sasNote"> </div><div class="sasSource"> 107        </div><div class="sasSource"> 108        ods text=</div><div class="sasSource"> 109        "Table 1 summarizes the study population. The sample consisted of 500 patients with a mean age of 57.8 years (SD=10.4).</div><div class="sasSource"> 109      ! Overall, 76.4 percent of patients were up-to-date on breast cancer screening.";</div><div class="sasSource"> 110        </div><div class="sasSource"> 111        title1 "Table 2. Rural and Urban Breast Cancer Screening Status";</div><div class="sasSource"> 112        proc freq data=final."DATA.BC"n;</div><div class="sasNote" id="sasLogNote7_1796684421881"> NOTE: Data file FINAL.'DATA.BC'.DATA is in a format that is native to another host, or the file encoding does not match the session </div><div class="sasNote">       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce </div><div class="sasNote">       performance.</div><div class="sasSource"> 113        </div><div class="sasSource"> 114        tables rural_urban*up_to_date_screening / chisq;</div><div class="sasSource"> 115        </div><div class="sasSource"> 116        run;</div><div class="sasNote"> </div><div class="sasNote" id="sasLogNote8_1796684421881"> NOTE: There were 500 observations read from the data set FINAL.'DATA.BC'n.</div><div class="sasNote" id="sasLogNote9_1796684421881"> NOTE: PROCEDURE FREQ used (Total process time):</div><div class="sasNote">       real time           0.04 seconds</div><div class="sasNote">       user cpu time       0.03 seconds</div><div class="sasNote">       system cpu time     0.00 seconds</div><div class="sasNote">       memory              1981.00k</div><div class="sasNote">       OS Memory           31656.00k</div><div class="sasNote">       Timestamp           12/07/2026 11:00:22 PM</div><div class="sasNote">       Step Count                        131  Switch Count  4</div><div class="sasNote">       Page Faults                       0</div><div class="sasNote">       Page Reclaims                     206</div><div class="sasNote">       Page Swaps                        0</div><div class="sasNote">       Voluntary Context Switches        38</div><div class="sasNote">       Involuntary Context Switches      0</div><div class="sasNote">       Block Input Operations            0</div><div class="sasNote">       Block Output Operations           560</div><div class="sasNote">       </div><div class="sasNote"> </div><div class="sasSource"> 117        </div><div class="sasSource"> 118        ods text=</div><div class="sasSource"> 119        "Screening completion differed significantly between rural and urban patients. Among rural patients, 70.6 percent were</div><div class="sasSource"> 119      ! up-to-date on breast cancer screening compared with 79.4 percent of urban patients (Chi-square=4.83, p=0.028).";</div><div class="sasSource"> 120        </div><div class="sasSource"> 121        title1 "Age Summary Statistics";</div><div class="sasSource"> 122        </div><div class="sasSource"> 123        proc means data=final."DATA.BC"n;</div><div class="sasNote" id="sasLogNote10_1796684421881"> NOTE: Data file FINAL.'DATA.BC'.DATA is in a format that is native to another host, or the file encoding does not match the session </div><div class="sasNote">       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce </div><div class="sasNote">       performance.</div><div class="sasSource"> 124        </div><div class="sasSource"> 125        var age;</div><div class="sasSource"> 126        </div><div class="sasSource"> 127        run;</div><div class="sasNote"> </div><div class="sasNote" id="sasLogNote11_1796684421881"> NOTE: There were 500 observations read from the data set FINAL.'DATA.BC'n.</div><div class="sasNote" id="sasLogNote12_1796684421881"> NOTE: PROCEDURE MEANS used (Total process time):</div><div class="sasNote">       real time           0.01 seconds</div><div class="sasNote">       user cpu time       0.01 seconds</div><div class="sasNote">       system cpu time     0.01 seconds</div><div class="sasNote">       memory              7038.03k</div><div class="sasNote">       OS Memory           37572.00k</div><div class="sasNote">       Timestamp           12/07/2026 11:00:22 PM</div><div class="sasNote">       Step Count                        132  Switch Count  1</div><div class="sasNote">       Page Faults                       0</div><div class="sasNote">       Page Reclaims                     1619</div><div class="sasNote">       Page Swaps                        0</div><div class="sasNote">       Voluntary Context Switches        29</div><div class="sasNote">       Involuntary Context Switches      1</div><div class="sasNote">       Block Input Operations            0</div><div class="sasNote">       Block Output Operations           0</div><div class="sasNote">       </div><div class="sasNote"> </div><div class="sasSource"> 128        </div><div class="sasSource"> 129        title1 "Figure 1. Breast Cancer Screening Completion by Rural and Urban Residence";</div><div class="sasSource"> 130        </div><div class="sasSource"> 131        proc sgplot data=final."DATA.BC"n;</div><div class="sasNote" id="sasLogNote13_1796684421881"> NOTE: Data file FINAL.'DATA.BC'.DATA is in a format that is native to another host, or the file encoding does not match the session </div><div class="sasNote">       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce </div><div class="sasNote">       performance.</div><div class="sasSource"> 132        </div><div class="sasSource"> 133        vbar rural_urban /</div><div class="sasSource"> 134        group=up_to_date_screening</div><div class="sasSource"> 135        groupdisplay=cluster;</div><div class="sasSource"> 136        </div><div class="sasSource"> 137        run;</div><div class="sasNote"> </div><div class="sasNote" id="sasLogNote14_1796684421881"> NOTE: PROCEDURE SGPLOT used (Total process time):</div><div class="sasNote">       real time           0.14 seconds</div><div class="sasNote">       user cpu time       0.06 seconds</div><div class="sasNote">       system cpu time     0.01 seconds</div><div class="sasNote">       memory              14528.64k</div><div class="sasNote">       OS Memory           44328.00k</div><div class="sasNote">       Timestamp           12/07/2026 11:00:22 PM</div><div class="sasNote">       Step Count                        133  Switch Count  2</div><div class="sasNote">       Page Faults                       0</div><div class="sasNote">       Page Reclaims                     3905</div><div class="sasNote">       Page Swaps                        0</div><div class="sasNote">       Voluntary Context Switches        250</div><div class="sasNote">       Involuntary Context Switches      1</div><div class="sasNote">       Block Input Operations            0</div><div class="sasNote">       Block Output Operations           648</div><div class="sasNote">       </div><div class="sasNote" id="sasLogNote15_1796684421881"> NOTE: There were 500 observations read from the data set FINAL.'DATA.BC'n.</div></div><div><div class="sasNote"> </div><div class="sasSource"> 138        </div><div class="sasSource"> 139        ods text=</div><div class="sasSource"> 140        "Figure 1 demonstrates higher screening completion rates among urban patients compared with rural patients.";</div><div class="sasSource"> 141        </div><div class="sasSource"> 142        title1 "Figure 2. Breast Cancer Screening Completion by Annual Wellness Visit Status";</div><div class="sasSource"> 143        </div><div class="sasSource"> 144        proc sgplot data=final."DATA.BC"n;</div><div class="sasNote" id="sasLogNote16_1796684421881"> NOTE: Data file FINAL.'DATA.BC'.DATA is in a format that is native to another host, or the file encoding does not match the session </div><div class="sasNote">       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce </div><div class="sasNote">       performance.</div><div class="sasSource"> 145        </div><div class="sasSource"> 146        vbar annual_wellness_visit /</div><div class="sasSource"> 147        group=up_to_date_screening</div><div class="sasSource"> 148        groupdisplay=cluster;</div><div class="sasSource"> 149        </div><div class="sasSource"> 150        run;</div><div class="sasNote"> </div><div class="sasNote" id="sasLogNote17_1796684421881"> NOTE: PROCEDURE SGPLOT used (Total process time):</div><div class="sasNote">       real time           0.11 seconds</div><div class="sasNote">       user cpu time       0.05 seconds</div><div class="sasNote">       system cpu time     0.01 seconds</div><div class="sasNote">       memory              2458.79k</div><div class="sasNote">       OS Memory           44972.00k</div><div class="sasNote">       Timestamp           12/07/2026 11:00:22 PM</div><div class="sasNote">       Step Count                        134  Switch Count  2</div><div class="sasNote">       Page Faults                       0</div><div class="sasNote">       Page Reclaims                     891</div><div class="sasNote">       Page Swaps                        0</div><div class="sasNote">       Voluntary Context Switches        237</div><div class="sasNote">       Involuntary Context Switches      2</div><div class="sasNote">       Block Input Operations            0</div><div class="sasNote">       Block Output Operations           456</div><div class="sasNote">       </div><div class="sasNote" id="sasLogNote18_1796684421881"> NOTE: There were 500 observations read from the data set FINAL.'DATA.BC'n.</div><div class="sasNote"> </div><div class="sasSource"> 151        </div><div class="sasSource"> 152        ods text=</div><div class="sasSource"> 153        "Figure 2 suggests that patients who completed annual wellness visits were more likely to be up-to-date on breast cancer</div><div class="sasSource"> 153      ! screening.";</div><div class="sasSource"> 154        </div><div class="sasSource"> 155        </div><div class="sasSource"> 156        ods text= "Crude Logistic Regression";</div><div class="sasSource"> 157        </div><div class="sasSource"> 158        title1 "Crude Logistic Regression Model";</div><div class="sasSource"> 159        </div><div class="sasSource"> 160        proc logistic data=final."DATA.BC"n descending;</div><div class="sasNote" id="sasLogNote19_1796684421881"> NOTE: Data file FINAL.'DATA.BC'.DATA is in a format that is native to another host, or the file encoding does not match the session </div><div class="sasNote">       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce </div><div class="sasNote">       performance.</div><div class="sasSource"> 161        </div><div class="sasSource"> 162        class rural_urban(ref="Urban") / param=ref;</div><div class="sasSource"> 163        </div><div class="sasSource"> 164        model up_to_date_screening = rural_urban;</div><div class="sasSource"> 165        </div><div class="sasSource"> 166        run;</div><div class="sasNote"> </div><div class="sasNote" id="sasLogNote20_1796684421881"> NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening='Yes'.</div><div class="sasNote" id="sasLogNote21_1796684421881"> NOTE: Convergence criterion (GCONV=1E-8) satisfied.</div><div class="sasNote" id="sasLogNote22_1796684421881"> NOTE: There were 500 observations read from the data set FINAL.'DATA.BC'n.</div><div class="sasNote" id="sasLogNote23_1796684421881"> NOTE: PROCEDURE LOGISTIC used (Total process time):</div><div class="sasNote">       real time           0.07 seconds</div><div class="sasNote">       user cpu time       0.07 seconds</div><div class="sasNote">       system cpu time     0.01 seconds</div><div class="sasNote">       memory              2942.82k</div><div class="sasNote">       OS Memory           44720.00k</div><div class="sasNote">       Timestamp           12/07/2026 11:00:22 PM</div><div class="sasNote">       Step Count                        135  Switch Count  0</div><div class="sasNote">       Page Faults                       0</div><div class="sasNote">       Page Reclaims                     212</div><div class="sasNote">       Page Swaps                        0</div><div class="sasNote">       Voluntary Context Switches        7</div><div class="sasNote">       Involuntary Context Switches      0</div><div class="sasNote">       Block Input Operations            0</div><div class="sasNote">       Block Output Operations           72</div><div class="sasNote">       </div><div class="sasNote"> </div><div class="sasSource"> 167        </div><div class="sasSource"> 168        ods text= "Crude logistic regression demonstrated that rural patients had significantly lower odds of being up-to-date on</div><div class="sasSource"> 168      !  breast cancer screening compared with urban patients (OR=0.623, 95% CI: 0.408-0.952, p=0.0287).";</div><div class="sasSource"> 169        </div><div class="sasSource"> 170        ods text="Adjusted Logistic Regression";</div><div class="sasSource"> 171        </div><div class="sasSource"> 172        title1 "Adjusted Logistic Regression Model";</div><div class="sasSource"> 173        </div><div class="sasSource"> 174        proc logistic data=final."DATA.BC"n descending;</div><div class="sasNote" id="sasLogNote24_1796684421881"> NOTE: Data file FINAL.'DATA.BC'.DATA is in a format that is native to another host, or the file encoding does not match the session </div><div class="sasNote">       encoding. Cross Environment Data Access will be used, which might require additional CPU resources and might reduce </div><div class="sasNote">       performance.</div><div class="sasSource"> 175        </div><div class="sasSource"> 176        class</div><div class="sasSource"> 177        rural_urban(ref="Urban")</div><div class="sasSource"> 178        insurance(ref="Commercial")</div><div class="sasSource"> 179        annual_wellness_visit(ref="No")</div><div class="sasSource"> 180        pcp_assigned(ref="No")</div><div class="sasSource"> 181        reminder_sent(ref="No")</div><div class="sasSource"> 182        / param=ref;</div><div class="sasSource"> 183        </div><div class="sasSource"> 184        model up_to_date_screening =</div><div class="sasSource"> 185        </div><div class="sasSource"> 186        rural_urban</div><div class="sasSource"> 187        age</div><div class="sasSource"> 188        insurance</div><div class="sasSource"> 189        annual_wellness_visit</div><div class="sasSource"> 190        pcp_assigned</div><div class="sasSource"> 191        reminder_sent</div><div class="sasSource"> 192        no_show_history;</div><div class="sasSource"> 193        </div><div class="sasSource"> 194        run;</div><div class="sasNote"> </div><div class="sasNote" id="sasLogNote25_1796684421881"> NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening='Yes'.</div><div class="sasNote" id="sasLogNote26_1796684421881"> NOTE: Convergence criterion (GCONV=1E-8) satisfied.</div><div class="sasNote" id="sasLogNote27_1796684421881"> NOTE: There were 500 observations read from the data set FINAL.'DATA.BC'n.</div><div class="sasNote" id="sasLogNote28_1796684421881"> NOTE: PROCEDURE LOGISTIC used (Total process time):</div><div class="sasNote">       real time           0.09 seconds</div><div class="sasNote">       user cpu time       0.08 seconds</div><div class="sasNote">       system cpu time     0.00 seconds</div><div class="sasNote">       memory              2378.04k</div><div class="sasNote">       OS Memory           44720.00k</div><div class="sasNote">       Timestamp           12/07/2026 11:00:22 PM</div><div class="sasNote">       Step Count                        136  Switch Count  0</div><div class="sasNote">       Page Faults                       0</div><div class="sasNote">       Page Reclaims                     173</div><div class="sasNote">       Page Swaps                        0</div><div class="sasNote">       Voluntary Context Switches        7</div><div class="sasNote">       Involuntary Context Switches      1</div><div class="sasNote">       Block Input Operations            0</div><div class="sasNote">       Block Output Operations           152</div><div class="sasNote">       </div><div class="sasNote"> </div><div class="sasSource"> 195        </div><div class="sasSource"> 196        ods text=</div><div class="sasSource"> 197        "After adjustment for age, insurance type, annual wellness visit completion, PCP assignment, reminder status, and no-show</div><div class="sasSource"> 197      !  history, rural residence remained significantly associated with lower screening completion. Rural patients demonstrated</div><div class="sasSource"> 197      ! approximately 41 percent lower odds of being up-to-date on breast cancer screening compared with urban patients.</div><div class="sasSource"> 197      ! (OR=0.593, 95% CI: 0.384-0.916, p=0.0185).";</div><div class="sasSource"> 198        </div><div class="sasSource"> 199        ods text=</div><div class="sasSource"> 200        "No-show history was also significantly associated with screening completion (p=0.0286). Annual wellness visit completion</div><div class="sasSource"> 200      !  approached statistical significance (p=0.0601).";</div><div class="sasSource"> 201        </div><div class="sasSource"> 202        ods text="Conclusion";</div><div class="sasSource"> 203        </div><div class="sasSource"> 204        ods text=</div><div class="sasSource"> 205        "Overall, rural patients were significantly less likely to be up-to-date on breast cancer screening than urban patients.</div><div class="sasSource"> 205      ! This disparity remained significant after adjustment for demographic and healthcare utilization factors, suggesting that</div><div class="sasSource"> 205      ! targeted interventions may be needed to improve screening rates among rural populations.";</div><div class="sasSource"> 206        </div><div class="sasSource"> 207        </div><div class="sasSource"> 208        ods html close;</div><div class="sasSource"> 209        </div><div class="sasSource"> 210        OPTIONS NONOTES NOSTIMER NOSOURCE NOSYNTAXCHECK;</div><div class="sasSource"> 220        </div></div></pre></div></div>
+<p>
+</div>
+<div>
+<hr><h3>Results: Final_Project_Analysis.sas</h3>
+<div id="div_e46016e6-90fb-461f-9a24-f333a8632c6c" class="ods_e46016e6-90fb-461f-9a24-f333a8632c6c">
+
+
+<meta charset="utf-8">
+<meta content="SAS 9.4" name="generator">
+<title>Results: Final_Project_Analysis.sas</title>
+<style>
+/*<![CDATA[*/
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c section > table, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c section > pre, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c div > table,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c div > pre, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c article > table, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c article > pre,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j section > table, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j section > pre, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j div > table,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j div > pre, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j article > table, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j article > pre,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c p.note, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c p.warning, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c p.error, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c p.fatal,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j p.note, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j p.warning, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j p.error, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j p.fatal,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.c > table.layoutcontainer, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body.j > table.layoutcontainer { margin-left: auto; margin-right: auto }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.l table, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.l pre, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.l p.note,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.l p.warning, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.l p.error, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.l p.fatal { margin-left: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.c table, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.c pre, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.c p.note,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.c p.warning, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.c p.error, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.c p.fatal { margin-left: auto; margin-right: auto }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.r table, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.r pre, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.r p.note,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.r table, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.r pre, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.r p.note,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.r p.warning, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.r p.error, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion.r p.fatal { margin-right: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c article, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c aside, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c details, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c figcaption, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c figure, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c footer, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c header, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c hgroup, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c nav, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c section { display: block }
+html.ods_e46016e6-90fb-461f-9a24-f333a8632c6c { font-size: 100% }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body { margin: 1em; font-size: 13px; line-height: 1.231 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c sup { position: relative; vertical-align: baseline; bottom: 0.25em; font-size: 0.8em }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c sub { position: relative; vertical-align: baseline; top: 0.25em; font-size: 0.8em }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c ul, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c ol { margin: 1em 0; padding: 0 0 0 40px }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c dd { margin: 0 0 0 40px }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c nav ul, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c nav ol { list-style: none; list-style-image: none; margin: 0; padding: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c img { border: 0; vertical-align: middle }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c svg:not(:root) { overflow: hidden }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c figure { margin: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c table { border-collapse: collapse; border-spacing: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutcontainer { border-collapse: separate; border-spacing: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c p { margin-top: 0; text-align: left }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c h1.heading1 { text-align: left }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c h2.heading2 { text-align: left }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c h3.heading3 { text-align: left }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c h4.heading4 { text-align: left }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c h5.heading5 { text-align: left }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c h6.heading6 { text-align: left }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c span { text-align: left }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c table { margin-bottom: 1em }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c td, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c th { text-align: left; padding: 3px 6px; vertical-align: top }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c td[class$="fixed"], .ods_e46016e6-90fb-461f-9a24-f333a8632c6c th[class$="fixed"] { white-space: pre }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c section, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c article { padding-top: 1px; padding-bottom: 8px }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c hr.pagebreak { height: 0px; border: 0; border-bottom: 1px solid #c0c0c0; margin: 1em 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .stacked-value { text-align: left; display: block }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .stacked-cell > .stacked-value, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c td.data > td.data, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c th.data > td.data, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c th.data > th.data, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c td.data > th.data, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c th.header > th.header { border: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .stacked-cell > div.data { border-width: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer { white-space: nowrap; margin-bottom: 1em }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer > p { margin: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer > p > span { display: inline-block; width: 100%; white-space: normal }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .batch { display: table }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .toc { display: none }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .proc_note_group, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .proc_title_group { margin-bottom: 1em }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c p.proctitle { margin: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c p.note, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c p.warning, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c p.error, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c p.fatal { display: table }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .notebanner, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .warnbanner, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .errorbanner, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .fatalbanner,
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .notecontent, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .warncontent, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .errorcontent, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .fatalcontent { display: table-cell; padding: 0.5em }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .notebanner, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .warnbanner, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .errorbanner, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .fatalbanner { padding-right: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body > div > ol li { text-align: left }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .beforecaption > h4 { margin-top: 0; margin-bottom: 0 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .c { text-align: center }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .r { text-align: right }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .l { text-align: left }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .j { text-align: justify }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .d { text-align: right }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .b { vertical-align: bottom }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .m { vertical-align: middle }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .t { vertical-align: top }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .accessiblecaption {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c a:active { color: #800080 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .aftercaption {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    padding-top: 4pt;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .batch > colgroup {
+    border-left: 1px solid #c1c1c1;
+    border-right: 1px solid #c1c1c1;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .batch > tbody, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .batch > thead, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .batch > tfoot {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 1px solid #c1c1c1;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .batch { border: hidden; }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .batch {
+    background-color: #fafbfe;
+    border: 1px solid #c1c1c1;
+    border-collapse: separate;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: 'SAS Monospace', 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    padding: 7px;
+    }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .beforecaption {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .body {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bodydate {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    text-align: right;
+    vertical-align: top;
+    width: 100%;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bycontentfolder {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .byline {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bylinecontainer > col, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bylinecontainer > colgroup > col, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bylinecontainer > colgroup, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bylinecontainer > tr, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bylinecontainer > * > tr, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bylinecontainer > thead, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bylinecontainer > tbody, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bylinecontainer > tfoot { border: none; }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .bylinecontainer {
+    background-color: #fafbfe;
+    border: none;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .caption {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .cell, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .container {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .contentfolder, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .contentitem {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .contentproclabel, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .contentprocname {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .contents {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: decimal;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .contentsdate {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .contenttitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .continued {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    width: 100%;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .data, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .dataemphasis {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .dataemphasisfixed {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .dataempty {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .datafixed {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .datastrong {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .datastrongfixed {
+    background-color: #ffffff;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .date {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .document {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .errorbanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .errorcontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .errorcontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .extendedpage {
+    background-color: #fafbfe;
+    border-style: solid;
+    border-width: 1pt;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+    text-align: center;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .fatalbanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .fatalcontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .fatalcontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .folderaction {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .footer {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .footeremphasis {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .footeremphasisfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .footerempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .footerfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .footerstrong {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .footerstrongfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .frame {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .graph > colgroup {
+    border-left: 1px solid #c1c1c1;
+    border-right: 1px solid #c1c1c1;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .graph > tbody, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .graph > thead, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .graph > tfoot {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 1px solid #c1c1c1;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .graph { border: hidden; }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .graph {
+    background-color: #fafbfe;
+    border: 1px solid #c1c1c1;
+    border-collapse: separate;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .header {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .headeremphasis {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .headeremphasisfixed {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .headerempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .headerfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .headersandfooters {
+    background-color: #edf2f9;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .headerstrong {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .headerstrongfixed {
+    background-color: #d8dbd3;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #000000;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .heading1, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .heading2, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .heading3, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .heading4, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .heading5, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .heading6 { font-family: Arial, Helvetica, sans-serif }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .index {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .indexaction, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .indexitem {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .indexprocname {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .indextitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutcontainer, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .layoutregion {
+    border-width: 0;
+    border-spacing: 30px;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .linecontent {
+    background-color: #fafbfe;
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c a:link { color: #0000ff }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .list {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: disc;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .list10 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .list2 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: circle;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .list3, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .list4, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .list5, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .list6, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .list7, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .list8, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .list9 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .listitem {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: disc;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .listitem10 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .listitem2 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: circle;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .listitem3, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .listitem4, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .listitem5, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .listitem6, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .listitem7, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .listitem8, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .listitem9 {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: square;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .note {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .notebanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .notecontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .notecontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .output > colgroup {
+    border-left: 1px solid #c1c1c1;
+    border-right: 1px solid #c1c1c1;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .output > tbody, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .output > thead, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .output > tfoot {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 1px solid #c1c1c1;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .output { border: hidden; }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .output {
+    background-color: #fafbfe;
+    border: 1px solid #c1c1c1;
+    border-collapse: separate;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .pageno {
+    background-color: #fafbfe;
+    border-spacing: 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    text-align: right;
+    vertical-align: top;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .pages {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: decimal;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .pagesdate {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .pagesitem {
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    list-style-type: none;
+    margin-left: 6pt;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .pagesproclabel, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .pagesprocname {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .pagestitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .paragraph {
+    background-color: #fafbfe;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .parskip > col, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .parskip > colgroup > col, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .parskip > colgroup, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .parskip > tr, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .parskip > * > tr, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .parskip > thead, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .parskip > tbody, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .parskip > tfoot { border: none; }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .parskip {
+    border: none;
+    border-spacing: 0;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+    }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .prepage {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    text-align: left;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .proctitle {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .proctitlefixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowfooter {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowfooteremphasis {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowfooteremphasisfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowfooterempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowfooterfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowfooterstrong {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowfooterstrongfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowheader {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowheaderemphasis {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowheaderemphasisfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: italic;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowheaderempty {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowheaderfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowheaderstrong {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .rowheaderstrongfixed {
+    background-color: #edf2f9;
+    border-color: #b0b7bb;
+    border-style: solid;
+    border-width: 0 1px 1px 0;
+    color: #112277;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemfooter, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemfooter10, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemfooter2, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemfooter3, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemfooter4, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemfooter5, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemfooter6, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemfooter7, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemfooter8, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemfooter9 {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemtitle, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemtitle10, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemtitle2, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemtitle3, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemtitle4, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemtitle5, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemtitle6, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemtitle7, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemtitle8, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systemtitle9 {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer > col, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer > colgroup > col, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer > colgroup, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer > tr, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer > * > tr, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer > thead, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer > tbody, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer > tfoot { border: none; }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .systitleandfootercontainer {
+    background-color: #fafbfe;
+    border: none;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .table > col, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .table > colgroup > col {
+    border-left: 1px solid #c1c1c1;
+    border-right: 0 solid #c1c1c1;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .table > tr, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .table > * > tr {
+    border-top: 1px solid #c1c1c1;
+    border-bottom: 0 solid #c1c1c1;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .table { border: hidden; }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .table {
+    border-color: #c1c1c1;
+    border-style: solid;
+    border-width: 1px 0 0 1px;
+    border-collapse: collapse;
+    border-spacing: 0;
+    }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .titleandnotecontainer > col, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .titleandnotecontainer > colgroup > col, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .titleandnotecontainer > colgroup, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .titleandnotecontainer > tr, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .titleandnotecontainer > * > tr, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .titleandnotecontainer > thead, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .titleandnotecontainer > tbody, .ods_e46016e6-90fb-461f-9a24-f333a8632c6c .titleandnotecontainer > tfoot { border: none; }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .titleandnotecontainer {
+    background-color: #fafbfe;
+    border: none;
+    border-spacing: 1px;
+    color: #000000;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+    width: 100%;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .titlesandfooters {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .usertext {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c a:visited { color: #800080 }
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .warnbanner {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: bold;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .warncontent {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: Arial, 'Albany AMT', Helvetica, Helv;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+.ods_e46016e6-90fb-461f-9a24-f333a8632c6c .warncontentfixed {
+    background-color: #fafbfe;
+    color: #112277;
+    font-family: 'Courier New', Courier;
+    font-size: x-small;
+    font-style: normal;
+    font-weight: normal;
+}
+/*]]>*/
+</style>
+
+
+<div id="div_e46016e6-90fb-461f-9a24-f333a8632c6c" class="c body">
+<h1 class="body toc">Results: Final_Project_Analysis.sas</h1>
+<p class="usertext">Research Question:</p>
+<p class="usertext">Are rural patients less likely than urban patients to be up-to-date on breast cancer screening after adjusting for age, insurance type, annual wellness visit completion, primary care provider assignment, reminder status, and no-show history?</p>
+<p class="usertext">Hypothesis:Rural patients will have lower odds of being up-to-date on breast cancer screening compared with urban patients.</p>
+<p class="usertext">Methods:</p>
+<p class="usertext">This analysis included 500 patients aged 40 to 74 years. The primary outcome was Up_To_Date_Screening. The primary predictor was Rural_Urban residence status. Descriptive statistics, chi-square testing, crude logistic regression, and adjusted logistic regression were performed.</p>
+<section id="IDX" data-name="Freq" data-sec-type="proc">
+<h1 class="contentprocname toc">The Freq Procedure</h1>
+<section>
+<h1 class="contentfolder toc">Table Race_Ethnicity</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Race_Ethnicity</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Race_Ethnicity</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Asian</th>
+<td class="r data">37</td>
+<td class="r data">7.40</td>
+<td class="r data">37</td>
+<td class="r data">7.40</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Black</th>
+<td class="r data">92</td>
+<td class="r data">18.40</td>
+<td class="r data">129</td>
+<td class="r data">25.80</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Hispanic</th>
+<td class="r data">88</td>
+<td class="r data">17.60</td>
+<td class="r data">217</td>
+<td class="r data">43.40</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Other</th>
+<td class="r data">16</td>
+<td class="r data">3.20</td>
+<td class="r data">233</td>
+<td class="r data">46.60</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">White</th>
+<td class="r data">267</td>
+<td class="r data">53.40</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX1">
+<h1 class="contentfolder toc">Table Insurance</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Insurance</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Insurance</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Commercial</th>
+<td class="r data">246</td>
+<td class="r data">49.20</td>
+<td class="r data">246</td>
+<td class="r data">49.20</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Medicaid</th>
+<td class="r data">91</td>
+<td class="r data">18.20</td>
+<td class="r data">337</td>
+<td class="r data">67.40</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Medicare</th>
+<td class="r data">140</td>
+<td class="r data">28.00</td>
+<td class="r data">477</td>
+<td class="r data">95.40</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Uninsured</th>
+<td class="r data">23</td>
+<td class="r data">4.60</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX2">
+<h1 class="contentfolder toc">Table Rural_Urban</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Rural_Urban</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Rural_Urban</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural</th>
+<td class="r data">170</td>
+<td class="r data">34.00</td>
+<td class="r data">170</td>
+<td class="r data">34.00</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Urban</th>
+<td class="r data">330</td>
+<td class="r data">66.00</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX3">
+<h1 class="contentfolder toc">Table Annual_Wellness_Visit</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Annual_Wellness_Visit</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Annual_Wellness_Visit</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">156</td>
+<td class="r data">31.20</td>
+<td class="r data">156</td>
+<td class="r data">31.20</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">344</td>
+<td class="r data">68.80</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX4">
+<h1 class="contentfolder toc">Table No_Show_History</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">No_Show_History</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">No_Show_History</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">0</th>
+<td class="r data">322</td>
+<td class="r data">64.40</td>
+<td class="r data">322</td>
+<td class="r data">64.40</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<td class="r data">101</td>
+<td class="r data">20.20</td>
+<td class="r data">423</td>
+<td class="r data">84.60</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<td class="r data">77</td>
+<td class="r data">15.40</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX5">
+<h1 class="contentfolder toc">Table PCP_Assigned</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">PCP_Assigned</th>
+</tr>
+<tr>
+<th class="b header" scope="col">PCP_Assigned</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">53</td>
+<td class="r data">10.60</td>
+<td class="r data">53</td>
+<td class="r data">10.60</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">447</td>
+<td class="r data">89.40</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX6">
+<h1 class="contentfolder toc">Table Reminder_Sent</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Reminder_Sent</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Reminder_Sent</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">125</td>
+<td class="r data">25.00</td>
+<td class="r data">125</td>
+<td class="r data">25.00</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">375</td>
+<td class="r data">75.00</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section id="IDX7">
+<h1 class="contentfolder toc">Table Up_To_Date_Screening</h1>
+<article aria-label="One-Way Frequencies">
+<h1 class="contentitem toc">One-Way Frequencies</h1>
+<table class="table" style="border-spacing: 0" aria-label="One-Way Frequencies">
+<caption aria-label="One-Way Frequencies"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Up_To_Date_Screening</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Up_To_Date_Screening</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col">Percent</th>
+<th class="r b header" scope="col">Cumulative<br>Frequency</th>
+<th class="r b header" scope="col">Cumulative<br>Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">118</td>
+<td class="r data">23.60</td>
+<td class="r data">118</td>
+<td class="r data">23.60</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">382</td>
+<td class="r data">76.40</td>
+<td class="r data">500</td>
+<td class="r data">100.00</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+</section>
+<p class="usertext">Table 1 summarizes the study population. The sample consisted of 500 patients with a mean age of 57.8 years (SD=10.4). Overall, 76.4 percent of patients were up-to-date on breast cancer screening.</p>
+<section data-name="Freq" data-sec-type="proc">
+<hr class="pagebreak">
+<div id="IDX8" class="systitleandfootercontainer" style="border-spacing: 1px">
+<p><span class="c systemtitle">Table 2. Rural and Urban Breast Cancer Screening Status</span> </p>
+</div>
+<div class="proc_title_group">
+<p class="c proctitle">The FREQ Procedure</p>
+</div>
+<h1 class="contentprocname toc">The Freq Procedure</h1>
+<section>
+<h1 class="contentfolder toc">Table Rural_Urban * Up_To_Date_Screening</h1>
+<article aria-label="Cross-Tabular Freq Table">
+<h1 class="contentitem toc">Cross-Tabular Freq Table</h1>
+<table role="presentation">
+<tbody><tr>
+<td class="c t"><table class="table" style="border-spacing: 0">
+<colgroup><col></colgroup>
+<tbody>
+<tr>
+<th class="t header" scope="col">
+<div class="stacked-cell">
+<div class="t">Frequency</div>
+<div class="t">Percent</div>
+<div class="t">Row Pct</div>
+<div class="t">Col Pct</div>
+</div>
+</th>
+</tr>
+</tbody>
+</table>
+</td>
+<td><table class="table" style="border-spacing: 0" aria-label="Cross-Tabular Freq Table">
+<caption aria-label="Cross-Tabular Freq Table"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c header" colspan="4" scope="colgroup">Table&nbsp;of&nbsp;Rural_Urban&nbsp;by&nbsp;Up_To_Date_Screening</th>
+</tr>
+<tr>
+<th class="c b header" rowspan="2" scope="col">Rural_Urban(Rural_Urban)</th>
+<th class="c b header" colspan="3" scope="colgroup">Up_To_Date_Screening(Up_To_Date_Screening)</th>
+</tr>
+<tr>
+<th class="r header" scope="col">No</th>
+<th class="r header" scope="col">Yes</th>
+<th class="r header" scope="col">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="t rowheader" scope="row">Rural</th>
+<td class="r t data">
+<div class="stacked-cell">
+<div class="r t">50</div>
+<div class="r t">10.00</div>
+<div class="r t">29.41</div>
+<div class="r t">42.37</div>
+</div>
+</td>
+<td class="r t data">
+<div class="stacked-cell">
+<div class="r t">120</div>
+<div class="r t">24.00</div>
+<div class="r t">70.59</div>
+<div class="r t">31.41</div>
+</div>
+</td>
+<td class="r t data">
+<div class="stacked-cell">
+<div class="r t">170</div>
+<div class="r t">34.00</div>
+<div class="r t">&nbsp;</div>
+<div class="r t">&nbsp;</div>
+</div>
+</td>
+</tr>
+<tr>
+<th class="t rowheader" scope="row">Urban</th>
+<td class="r t data">
+<div class="stacked-cell">
+<div class="r t">68</div>
+<div class="r t">13.60</div>
+<div class="r t">20.61</div>
+<div class="r t">57.63</div>
+</div>
+</td>
+<td class="r t data">
+<div class="stacked-cell">
+<div class="r t">262</div>
+<div class="r t">52.40</div>
+<div class="r t">79.39</div>
+<div class="r t">68.59</div>
+</div>
+</td>
+<td class="r t data">
+<div class="stacked-cell">
+<div class="r t">330</div>
+<div class="r t">66.00</div>
+<div class="r t">&nbsp;</div>
+<div class="r t">&nbsp;</div>
+</div>
+</td>
+</tr>
+<tr>
+<th class="t rowheader" scope="row">Total</th>
+<td class="r t data">
+<div class="stacked-cell">
+<div class="r t">118</div>
+<div class="r t">23.60</div>
+</div>
+</td>
+<td class="r t data">
+<div class="stacked-cell">
+<div class="r t">382</div>
+<div class="r t">76.40</div>
+</div>
+</td>
+<td class="r t data">
+<div class="stacked-cell">
+<div class="r t">500</div>
+<div class="r t">100.00</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody></table>
+</article>
+<div class="proc_note_group">
+<p class="c proctitle">Statistics for Table of Rural_Urban by Up_To_Date_Screening</p>
+</div>
+<article id="IDX9" aria-label="Chi-Square Tests">
+<h1 class="contentitem toc">Chi-Square Tests</h1>
+<table class="table" style="border-spacing: 0" aria-label="Chi-Square Tests">
+<caption aria-label="Chi-Square Tests"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="b header" scope="col">Statistic</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Value</th>
+<th class="r b header" scope="col">Prob</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">4.8252</td>
+<td class="r data">0.0280</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Likelihood Ratio Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">4.7184</td>
+<td class="r data">0.0298</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Continuity Adj. Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">4.3492</td>
+<td class="r data">0.0370</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Mantel-Haenszel Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">4.8156</td>
+<td class="r data">0.0282</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Phi Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0982</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Contingency Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0978</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Cramer's V</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0982</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX10" aria-label="Fisher&amp;apos;s Exact Test">
+<h1 class="contentitem toc">Fisher's Exact Test</h1>
+<table class="table" style="border-spacing: 0" aria-label="Fisher's Exact Test">
+<caption aria-label="Fisher's Exact Test"></caption>
+<colgroup><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="2" scope="colgroup">Fisher's Exact Test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Cell (1,1) Frequency (F)</th>
+<td class="r data">50</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Left-sided Pr &lt;= F</th>
+<td class="r data">0.9889</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Right-sided Pr &gt;= F</th>
+<td class="r data">0.0193</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&nbsp;</th>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Table Probability (P)</th>
+<td class="r data">0.0082</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Two-sided Pr &lt;= P</th>
+<td class="r data">0.0344</td>
+</tr>
+</tbody>
+</table>
+</article>
+<div class="proc_note_group">
+<p class="c proctitle">Sample Size = 500</p>
+</div>
+</section>
+</section>
+<p class="usertext">Screening completion differed significantly between rural and urban patients. Among rural patients, 70.6 percent were up-to-date on breast cancer screening compared with 79.4 percent of urban patients (Chi-square=4.83, p=0.028).</p>
+<section data-name="Means" data-sec-type="proc">
+<hr class="pagebreak">
+<div id="IDX11" class="systitleandfootercontainer" style="border-spacing: 1px">
+<p><span class="c systemtitle">Age Summary Statistics</span> </p>
+</div>
+<div class="proc_title_group">
+<p class="c proctitle">The MEANS Procedure</p>
+</div>
+<h1 class="contentprocname toc">The Means Procedure</h1>
+<article aria-label="Summary statistics">
+<h1 class="contentitem toc">Summary statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Summary statistics">
+<caption aria-label="Summary statistics"></caption>
+<colgroup><col><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Analysis Variable : Age Age</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">N</th>
+<th class="r b header" scope="col">Mean</th>
+<th class="r b header" scope="col">Std Dev</th>
+<th class="r b header" scope="col">Minimum</th>
+<th class="r b header" scope="col">Maximum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="r data">500</td>
+<td class="r data">57.8460000</td>
+<td class="r data">10.4276438</td>
+<td class="r data">40.0000000</td>
+<td class="r data">74.0000000</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<section data-name="SGPlot" data-sec-type="proc">
+<hr class="pagebreak">
+<h1 class="contentprocname toc">The SGPlot Procedure</h1>
+<article id="IDX12" aria-label="The SGPlot Procedure">
+<h1 class="contentitem toc">The SGPlot Procedure</h1>
+<div class="c">
+<img style="height: 480px; width: 640px" alt="The SGPlot Procedure" src="data:image/png;base64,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/vrr6+rqnF41+iYCGH2d8iuz104spKSkJDk5eerUqSdOnHB5nf/xH//x8MMPHz9+vKGh4e9///vw4cNXrFjh8rVY9fHHH3fPipywbt268vLy7lxjYGDgE088sXr1amPL6tWrFy9eHBgY2J1loBcggNFraTSaPXv2hIaGJicnV1dXd3T22traWbNmBQUF3X333RcvXnRklqioqCeffHLx4sWrVq1SW/Lz80ePHu3n56fT6Y4cOSJ+vUQzXmdfunRpzpw5wcHBaWlp9q9oT5w44ePjo74OCwu76667Xn31VXWwubn52WefjYyMjI2Nffvtt42bn5eXN23aNFtrsdqo0Wi2bNkSExMTFRW1f/9+Y6OdsVVVVcnJyUFBQX/+8587cwHqnDVr1ixatMiy3Ym3z3GLFi06dOjQDz/8IIT44YcfDh8+/PDDDwsbu7SsrGzatGlarVan033wwQeurQRujQBGb/b555+fOnVq8uTJy5cv7+i82dnZo0ePPnPmTGJi4p/+9CfHZ/z9739/+PBh9fXWrVuzsrKqq6uzsrIeffRRIYTppbYQYsWKFRMnTiwvL583b96aNWvsLPa1116bMGHCn//8Z8sLvpdeesnDw6O0tPSTTz45dOiQsb2iouLAgQO21mJr1UVFRQUFBStXrnziiScsy7Acu3z58rvuuuvs2bPdfCWqmj17to+Pz7Zt28zanX77HOHl5bV69eply5YJIZ599tkXXnjBy8tL2NilaWlpy5Ytq6ysXLt27a5du1xbCdyaprCwkO91wF0UFRWZdVeNRmN2x9jYotFoampqgoODz58/P3LkyDNnzthfuNmirrnmmsLCwpCQkIqKiltuueX06dMOztjY2BgYGNjc3Gw6zeXLlwMCAtRG0+mjo6P/7//+LywsrKGhYfjw4SdPnrRTYXFx8VtvvZWXlxcdHf3kk0/OmTNHbb/uuuu+/vrr0NBQs6qOHz+u0+lsrcVqo7G2pqYmPz+/1tZWs11qOTYqKuq7774LDg5ubm728fFx4ga+0e33vm71E9/vSk9bfQhLraeiomL8+PFffvnlwIEDjRU6/vap3r010eonvkWnim09hDVp0qTU1NR9+/Z99tlnaovVXZqYmJiamvrQQw9dc801Vpdj2avRFxQVFXEFDPem0WhaWlqMg83NzR4e/+7VwcHBQoiQkJCqqqqOLrmiokL9VC80NLSiosLxGcvLy8PDw9XXpaWlc+bMiY2NDQ0NNa3TdC3h4eEajaZ///4///yz/SXfeOONr732WllZWU5OTm5u7n/913+p7WfPnlW31IyavrbWYn/VPj4+bW1ttioxHVtdXR0QECCE8Pb2tl9/F4mIiMjOzn7ssd8ktNNvn+PWrVv3zDPPvPLKK6YrtdylX3zxhYeHx8SJE8eMGfO3v/2tKyqBmyKA4d7i4uJMnzo+duzYtddeaxxUH1WtqqqKjIzs6JIjIiLOnz+vzh4REeH4jH/5y19uv/129XVaWtqIESM+//zzmpoaqxNHRkYaDAb1jvSVK1ccWb6Hh8ekSZPy8vKMd1avuuqq2tpaO7NYXYsTq7YqIiJCXbvBYHB6IZ30wAMPGAyG999/37Qq594+x40ePVoIcfPNNxtbIiMjz58/b7ZLAwMDV69eferUqSVLlhhvWgCCAIa7W7VqVWZm5jfffNPY2Hj06NHMzEzTx1NfeOGFurq6TZs23X333R1d8qxZs1577bVLly699tprd911lyOzlJeXb9iw4fXXX3/++efVlsrKyjvvvLNfv37qJ6bqPduRI0eWlpaqE8yePfutt95qaGj49NNP77vvPjsLnz9//vbt20+dOtXU1HTmzJmXXnopKSlJHfXggw+uX7++rq6uuLh43rx5lvNaXYvjq7Zv+vTpW7Zsqa2tfe6555xeiNF3pact/3NkxtzcXNNP+p14+4pOFVv+16HiZ8+evWrVqrq6OtNdOnfu3A8++KChoSE0NDQ2NrZDC0QvV1hYqABuwmp3PXDgwNixY7Va7bhx4w4ePGhsF0Ls2LEjODg4JSWlpqam3YULk68hKYpSU1OTmpoaGBiYmppqf3bj0RQQEJCamlpSUmIctW3bttDQ0BtuuOG9996LiIj46aefFEX5/vvvhw4dOmnSJEVR6uvrH3jggeDg4ISEhF27dtlZy8WLF//4xz/Gxsb6+PjExMQsWbLk4sWL6qimpqann3564MCB6lPQlptjdS1WG4W172VZvjB9ff78+alTpwYGBm7evNlsH3Y1s9W98cYbxhbH3z4XFmB1l77//vsjR47UarVTpkwpKyuzXAgn4b6psLCQh7DgTjr0uIrl81noUhcuXLjqqqsaGhpkF+JmeAirb+IhLACdde+99+7Zs6euru7VV181/UAUgH0EMPqQTv7Vyc7/0cqesxYXmjt3bk5OzuDBgw8ePLhp0ybZ5QBugx9jQK9lef+5k3eku+eGttvdNk9LS0tLS5NdBeB+CGC4GX48FUDvQADDnfCsCoBeg8+AAQCQgAAGAEACAhgAAAkIYAAAJCCAAQCQgAAGAEACAhgAAAkIYAAAJCCAAQCQwEvwt/0AAOh2/z8964i2tFDtxgAAAABJRU5ErkJggg==">
+</div>
+</article>
+</section>
+<p class="usertext">Figure 1 demonstrates higher screening completion rates among urban patients compared with rural patients.</p>
+<section data-name="SGPlot" data-sec-type="proc">
+<hr class="pagebreak">
+<h1 class="contentprocname toc">The SGPlot Procedure</h1>
+<article id="IDX13" aria-label="The SGPlot Procedure">
+<h1 class="contentitem toc">The SGPlot Procedure</h1>
+<div class="c">
+<img style="height: 480px; width: 640px" alt="The SGPlot Procedure" src="data:image/png;base64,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evbs2QMGDBBC+Pr6VlRUhISECCH0er2vr6+1RoNOd3eIaN/e8NbF1eX0mbNNugwAADSQ5EvQP/300/DhwxcvXjxmzBi1JTY29ujRo+rrY8eOxcTEWGs0CAoMDP9TmOFfWGhoEy4BAACOkHkGvHv37uXLl+/YsSMyMtLQOHny5PT09M6dO7u6us6ePXvSpEnWGgEAaLlkBvDo0aMVRYmKijK0KIqSlpYmhBg+fLiiKDNnzpw4caIQwmIjAAAtl8wArq+vt9ielpamJu5NGwEAaKGay9eQAAC4rRDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEhDAAABIQAADACABAQwAgAQEMAAAEjgSwOXl5U6vAwCA24ojAdy1a9c///nPp06dcno1AADcJhwJ4BMnTmi12pEjRz7++OPffPON02sCAKDVcySAvby8pk6d+vPPP6elpc2fP793797btm2rq6tzenEAALRWjj+EpdFoRowYcejQoalTp44bNy42NvbgwYNOrAwAgFbMzeEpFUU5cODAihUrzp8/v3Llyr59+z733HO1tbUjR450Yn0AALRKjgTwlStX3n///dWrV995550vvfTSo48+qtFohBCffPLJgAEDCGAAAG7KkQDu3Lnz0KFDd+zYERsba9zerl274OBgJxUGAEBr5kgA//jjj9aCloeiAQCwhyMPYe3du3f8+PGGt+PGjdu0aZPzSgIAoPVzJIAXLFjwyiuvGN7OmTNn0aJFjnVfWFg4a9Ys9RaySmNGbdfpdFqtVqvV6nQ6x/oCAKD5cOQS9NWrV++44w7D26ioKL1e71j3MTEx/fv3N2lUFMWkRafTrVmzJicnR6PRpKSkCCFSU1Md6xEAgObAkTPg8ePHL1u2rKysrL6+vqysbMmSJU8//bRj3V++fHnfvn03HW3t2rWZmZlRUVGRkZEZGRnZ2dmOdQcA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r1ErijJjxoy33npLr9dv3759zpw5JnM2fmFeqsVpw8PDv/jiC71ev2fPnpSUFBuNFk2YMOH99983vN20aVNqaqpJMRbnZl4z0Gzl5uYSwIAz5efnx8fHG97Gx8fn5+errw2pcO3aNRcXF3saFUtZcuXKFTc3N2tDjc2ZMycrK0tRlGXLlj333HOKokydOnXp0qVqy9y5c9XRIiIiSkpKFEXR6/V33323yZzNXxiXanHazp07v/rqq2fOnDEuxmKjRfn5+V26dKmvr1cUpb6+/r777jNfhxbnRgCjBcnNzeUSNOBMy5Yty83N1fwhNzc3KyvLZBwPD4/6+np7Go0VFBSMHTs2Ojo6ODjY+AqtDampqeo1Z51Ol5qaKoSYMGHCxo0bhRAbN25UW4QQRUVFoaGhGo3Gx8fn3LlzN52tcakWp/3000+rq6sHDBjQq1evb775xkajRTExMVFRUeojbPv37+/QoUNMTIzJOPbPDWi+OAMGnOXcuXMdOnSora01tFy/fr1jx47nz59XrJzXWmzUaDTXrl1TFOXatWvC6JwvIyPjzJkzV69etTi5RQkJCStWrIiLizO0xMbGrlixok+fPoaWqKgovV5vMqF5FxZLtTitwfbt28PDw+1pNPHNN9/07dtXUZQ+ffp8++235v1anJv9qwWQjjNgwJlWrlw5bdo0d3d3Q4ubm9u0adNWrlzZoPlER0dv2rSpvLx86tSphsbi4uJHH320TZs206dPF0LU1dXZM6u0tLQ5c+aoD1upJkyYYNIyZsyY9evX19TUfP7550899VSDSrU4bUpKyu7du2tqaoKDgz08PGw0WpOQkCCEyMrKcnFxefDBB81HsD23rl27FhQUNGhBAAk4AwacoqysLCIioqqqyqRdr9dHRUWVlZUJu8+A9+7dGx4efuedd6rfGlIbN2/eHBwcfO+993744YdhYWG//fabYsepXlVVVWBgYHFxsaHl999/DwgIMK6zurp6/PjxgYGBsbGx27Zts1ahxVItTrtr166uXbt6eXndd999X375pY1GG/bt2yeE2L9/v3GjoV+LczMMPXnyZOfOnQcOHHjTXgBZcnNzNbm5uV26dJGS/QAA3J7y8vK4BA0AgARusgsA0FgWf+OEoihNX0mDtNCyAWchgIEWr4WGVgstG3AWLkEDACABAQwAgAQEMAAAEhDAAABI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">
+</div>
+</article>
+</section>
+<p class="usertext">Figure 2 suggests that patients who completed annual wellness visits were more likely to be up-to-date on breast cancer screening.</p>
+<p class="usertext">Crude Logistic Regression</p>
+<section data-name="Logistic" data-sec-type="proc">
+<hr class="pagebreak">
+<div id="IDX14" class="systitleandfootercontainer" style="border-spacing: 1px">
+<p><span class="c systemtitle">Crude Logistic Regression Model</span> </p>
+</div>
+<div class="proc_title_group">
+<p class="c proctitle">The LOGISTIC Procedure</p>
+</div>
+<h1 class="contentprocname toc">The Logistic Procedure</h1>
+<article aria-label="Model Information">
+<h1 class="contentitem toc">Model Information</h1>
+<table class="table" style="border-spacing: 0" aria-label="Model Information">
+<caption aria-label="Model Information"></caption>
+<colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Model Information</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Data Set</th>
+<td class="data">FINAL.'DATA.BC'n</td>
+<td class="data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Response Variable</th>
+<td class="data">Up_To_Date_Screening</td>
+<td class="data">Up_To_Date_Screening</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Response Levels</th>
+<td class="data">2</td>
+<td class="data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Model</th>
+<td class="data">binary logit</td>
+<td class="data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Optimization Technique</th>
+<td class="data">Fisher's scoring</td>
+<td class="data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX15" aria-label="Observations Summary">
+<h1 class="contentitem toc">Observations Summary</h1>
+<table class="table" style="border-spacing: 0" aria-label="Observations Summary">
+<caption aria-label="Observations Summary"></caption>
+<colgroup><col><col></colgroup>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Number of Observations Read</th>
+<td class="r data">500</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Observations Used</th>
+<td class="r data">500</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX16" aria-label="Response Profile">
+<h1 class="contentitem toc">Response Profile</h1>
+<table class="table" style="border-spacing: 0" aria-label="Response Profile">
+<caption aria-label="Response Profile"></caption>
+<colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Response Profile</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">Ordered<br>Value</th>
+<th class="b header" scope="col">Up_To_Date_Screening</th>
+<th class="r b header" scope="col">Total<br>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<td class="data">Yes</td>
+<td class="r data">382</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<td class="data">No</td>
+<td class="r data">118</td>
+</tr>
+</tbody>
+</table>
+<div class="proc_note_group">
+<p class="c proctitle">Probability modeled is Up_To_Date_Screening='Yes'.</p>
+</div>
+</article>
+<article id="IDX17" aria-label="Class Level Information">
+<h1 class="contentitem toc">Class Level Information</h1>
+<table class="table" style="border-spacing: 0" aria-label="Class Level Information">
+<caption aria-label="Class Level Information"></caption>
+<colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Class Level Information</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Class</th>
+<th class="b header" scope="col">Value</th>
+<th class="c b header" scope="col">Design Variables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<th class="rowheader" scope="row">Rural</th>
+<td class="r data">1</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&nbsp;</th>
+<th class="rowheader" scope="row">Urban</th>
+<td class="r data">0</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX18" aria-label="Convergence Status">
+<h1 class="contentitem toc">Convergence Status</h1>
+<table class="table" style="border-spacing: 0" aria-label="Convergence Status">
+<caption aria-label="Convergence Status"></caption>
+<colgroup><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" scope="col">Model Convergence Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="c data">Convergence criterion (GCONV=1E-8) satisfied.</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX19" aria-label="Fit Statistics">
+<h1 class="contentitem toc">Fit Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Fit Statistics">
+<caption aria-label="Fit Statistics"></caption>
+<colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Model Fit Statistics</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Criterion</th>
+<th class="r b header" scope="col">Intercept Only</th>
+<th class="r b header" scope="col">Intercept and Covariates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">AIC</th>
+<td class="r data">548.425</td>
+<td class="r data">545.707</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">SC</th>
+<td class="r data">552.640</td>
+<td class="r data">554.136</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">-2 Log L</th>
+<td class="r data">546.425</td>
+<td class="r data">541.707</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX20" aria-label="Global Tests">
+<h1 class="contentitem toc">Global Tests</h1>
+<table class="table" style="border-spacing: 0" aria-label="Global Tests">
+<caption aria-label="Global Tests"></caption>
+<colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Testing Global Null Hypothesis: BETA=0</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Test</th>
+<th class="r b header" scope="col">Chi-Square</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Pr&nbsp;&gt;&nbsp;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Likelihood Ratio</th>
+<td class="r data">4.7184</td>
+<td class="r data">1</td>
+<td class="r data">0.0298</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Score</th>
+<td class="r data">4.8252</td>
+<td class="r data">1</td>
+<td class="r data">0.0280</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Wald</th>
+<td class="r data">4.7842</td>
+<td class="r data">1</td>
+<td class="r data">0.0287</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX21" aria-label="Type 3 Tests">
+<h1 class="contentitem toc">Type 3 Tests</h1>
+<table class="table" style="border-spacing: 0" aria-label="Type 3 Tests">
+<caption aria-label="Type 3 Tests"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Type 3 Analysis of Effects</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Effect</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Wald<br>Chi-Square</th>
+<th class="r b header" scope="col">Pr&nbsp;&gt;&nbsp;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<td class="r data">1</td>
+<td class="r data">4.7842</td>
+<td class="r data">0.0287</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX22" aria-label="Parameter Estimates">
+<h1 class="contentitem toc">Parameter Estimates</h1>
+<table class="table" style="border-spacing: 0" aria-label="Parameter Estimates">
+<caption aria-label="Parameter Estimates"></caption>
+<colgroup><col><col></colgroup><colgroup><col><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="7" scope="colgroup">Analysis of Maximum Likelihood Estimates</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Parameter</th>
+<th class="b header" scope="col"> &nbsp;</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Estimate</th>
+<th class="r b header" scope="col">Standard<br>Error</th>
+<th class="r b header" scope="col">Wald<br>Chi-Square</th>
+<th class="r b header" scope="col">Pr&nbsp;&gt;&nbsp;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Intercept</th>
+<th class="rowheader" scope="row">&nbsp;</th>
+<td class="r data">1</td>
+<td class="r data">1.3488</td>
+<td class="r data">0.1361</td>
+<td class="r data">98.2218</td>
+<td class="r data">&lt;.0001</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<th class="rowheader" scope="row">Rural</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.4735</td>
+<td class="r data">0.2165</td>
+<td class="r data">4.7842</td>
+<td class="r data">0.0287</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX23" aria-label="Odds Ratios">
+<h1 class="contentitem toc">Odds Ratios</h1>
+<table class="table" style="border-spacing: 0" aria-label="Odds Ratios">
+<caption aria-label="Odds Ratios"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Odds Ratio Estimates</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Effect</th>
+<th class="r b header" scope="col">Point Estimate</th>
+<th class="c b header" colspan="2" scope="colgroup">95% Wald<br>Confidence Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban Rural vs Urban</th>
+<td class="r data">0.623</td>
+<td class="r data">0.408</td>
+<td class="r data">0.952</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX24" aria-label="Association Statistics">
+<h1 class="contentitem toc">Association Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Association Statistics">
+<caption aria-label="Association Statistics"></caption>
+<colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Association of Predicted Probabilities and Observed Responses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Percent Concordant</th>
+<td class="r data">29.1</td>
+<th class="rowheader" scope="row">Somers' D</th>
+<td class="r data">0.110</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Percent Discordant</th>
+<td class="r data">18.1</td>
+<th class="rowheader" scope="row">Gamma</th>
+<td class="r data">0.232</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Percent Tied</th>
+<td class="r data">52.8</td>
+<th class="rowheader" scope="row">Tau-a</th>
+<td class="r data">0.040</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Pairs</th>
+<td class="r data">45076</td>
+<th class="rowheader" scope="row">c</th>
+<td class="r data">0.555</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<p class="usertext">Crude logistic regression demonstrated that rural patients had significantly lower odds of being up-to-date on breast cancer screening compared with urban patients (OR=0.623, 95&nbsp;CI: 0.408-0.952, p=0.0287).</p>
+<p class="usertext">Adjusted Logistic Regression</p>
+<section data-name="Logistic" data-sec-type="proc">
+<hr class="pagebreak">
+<div id="IDX25" class="systitleandfootercontainer" style="border-spacing: 1px">
+<p><span class="c systemtitle">Adjusted Logistic Regression Model</span> </p>
+</div>
+<div class="proc_title_group">
+<p class="c proctitle">The LOGISTIC Procedure</p>
+</div>
+<h1 class="contentprocname toc">The Logistic Procedure</h1>
+<article aria-label="Model Information">
+<h1 class="contentitem toc">Model Information</h1>
+<table class="table" style="border-spacing: 0" aria-label="Model Information">
+<caption aria-label="Model Information"></caption>
+<colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Model Information</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Data Set</th>
+<td class="data">FINAL.'DATA.BC'n</td>
+<td class="data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Response Variable</th>
+<td class="data">Up_To_Date_Screening</td>
+<td class="data">Up_To_Date_Screening</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Response Levels</th>
+<td class="data">2</td>
+<td class="data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Model</th>
+<td class="data">binary logit</td>
+<td class="data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Optimization Technique</th>
+<td class="data">Fisher's scoring</td>
+<td class="data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX26" aria-label="Observations Summary">
+<h1 class="contentitem toc">Observations Summary</h1>
+<table class="table" style="border-spacing: 0" aria-label="Observations Summary">
+<caption aria-label="Observations Summary"></caption>
+<colgroup><col><col></colgroup>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Number of Observations Read</th>
+<td class="r data">500</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Number of Observations Used</th>
+<td class="r data">500</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX27" aria-label="Response Profile">
+<h1 class="contentitem toc">Response Profile</h1>
+<table class="table" style="border-spacing: 0" aria-label="Response Profile">
+<caption aria-label="Response Profile"></caption>
+<colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Response Profile</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">Ordered<br>Value</th>
+<th class="b header" scope="col">Up_To_Date_Screening</th>
+<th class="r b header" scope="col">Total<br>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<td class="data">Yes</td>
+<td class="r data">382</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<td class="data">No</td>
+<td class="r data">118</td>
+</tr>
+</tbody>
+</table>
+<div class="proc_note_group">
+<p class="c proctitle">Probability modeled is Up_To_Date_Screening='Yes'.</p>
+</div>
+</article>
+<article id="IDX28" aria-label="Class Level Information">
+<h1 class="contentitem toc">Class Level Information</h1>
+<table class="table" style="border-spacing: 0" aria-label="Class Level Information">
+<caption aria-label="Class Level Information"></caption>
+<colgroup><col><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="5" scope="colgroup">Class Level Information</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Class</th>
+<th class="b header" scope="col">Value</th>
+<th class="c b header" colspan="3" scope="colgroup">Design Variables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<th class="rowheader" scope="row">Rural</th>
+<td class="r data">1</td>
+<td class="r data">&nbsp;</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&nbsp;</th>
+<th class="rowheader" scope="row">Urban</th>
+<td class="r data">0</td>
+<td class="r data">&nbsp;</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance</th>
+<th class="rowheader" scope="row">Commercial</th>
+<td class="r data">0</td>
+<td class="r data">0</td>
+<td class="r data">0</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&nbsp;</th>
+<th class="rowheader" scope="row">Medicaid</th>
+<td class="r data">1</td>
+<td class="r data">0</td>
+<td class="r data">0</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&nbsp;</th>
+<th class="rowheader" scope="row">Medicare</th>
+<td class="r data">0</td>
+<td class="r data">1</td>
+<td class="r data">0</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&nbsp;</th>
+<th class="rowheader" scope="row">Uninsured</th>
+<td class="r data">0</td>
+<td class="r data">0</td>
+<td class="r data">1</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Annual_Wellness_Visit</th>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">0</td>
+<td class="r data">&nbsp;</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&nbsp;</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">&nbsp;</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">PCP_Assigned</th>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">0</td>
+<td class="r data">&nbsp;</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&nbsp;</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">&nbsp;</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Reminder_Sent</th>
+<th class="rowheader" scope="row">No</th>
+<td class="r data">0</td>
+<td class="r data">&nbsp;</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">&nbsp;</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">&nbsp;</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX29" aria-label="Convergence Status">
+<h1 class="contentitem toc">Convergence Status</h1>
+<table class="table" style="border-spacing: 0" aria-label="Convergence Status">
+<caption aria-label="Convergence Status"></caption>
+<colgroup><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" scope="col">Model Convergence Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="c data">Convergence criterion (GCONV=1E-8) satisfied.</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX30" aria-label="Fit Statistics">
+<h1 class="contentitem toc">Fit Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Fit Statistics">
+<caption aria-label="Fit Statistics"></caption>
+<colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Model Fit Statistics</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Criterion</th>
+<th class="r b header" scope="col">Intercept Only</th>
+<th class="r b header" scope="col">Intercept and Covariates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">AIC</th>
+<td class="r data">548.425</td>
+<td class="r data">544.916</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">SC</th>
+<td class="r data">552.640</td>
+<td class="r data">587.062</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">-2 Log L</th>
+<td class="r data">546.425</td>
+<td class="r data">524.916</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX31" aria-label="Global Tests">
+<h1 class="contentitem toc">Global Tests</h1>
+<table class="table" style="border-spacing: 0" aria-label="Global Tests">
+<caption aria-label="Global Tests"></caption>
+<colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Testing Global Null Hypothesis: BETA=0</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Test</th>
+<th class="r b header" scope="col">Chi-Square</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Pr&nbsp;&gt;&nbsp;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Likelihood Ratio</th>
+<td class="r data">21.5093</td>
+<td class="r data">9</td>
+<td class="r data">0.0106</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Score</th>
+<td class="r data">21.6383</td>
+<td class="r data">9</td>
+<td class="r data">0.0101</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Wald</th>
+<td class="r data">20.5944</td>
+<td class="r data">9</td>
+<td class="r data">0.0146</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX32" aria-label="Type 3 Tests">
+<h1 class="contentitem toc">Type 3 Tests</h1>
+<table class="table" style="border-spacing: 0" aria-label="Type 3 Tests">
+<caption aria-label="Type 3 Tests"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Type 3 Analysis of Effects</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Effect</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Wald<br>Chi-Square</th>
+<th class="r b header" scope="col">Pr&nbsp;&gt;&nbsp;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<td class="r data">1</td>
+<td class="r data">5.5443</td>
+<td class="r data">0.0185</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Age</th>
+<td class="r data">1</td>
+<td class="r data">0.1733</td>
+<td class="r data">0.6772</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance</th>
+<td class="r data">3</td>
+<td class="r data">5.2812</td>
+<td class="r data">0.1523</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Annual_Wellness_Visi</th>
+<td class="r data">1</td>
+<td class="r data">3.5336</td>
+<td class="r data">0.0601</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">PCP_Assigned</th>
+<td class="r data">1</td>
+<td class="r data">0.8830</td>
+<td class="r data">0.3474</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Reminder_Sent</th>
+<td class="r data">1</td>
+<td class="r data">1.9077</td>
+<td class="r data">0.1672</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">No_Show_History</th>
+<td class="r data">1</td>
+<td class="r data">4.7888</td>
+<td class="r data">0.0286</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX33" aria-label="Parameter Estimates">
+<h1 class="contentitem toc">Parameter Estimates</h1>
+<table class="table" style="border-spacing: 0" aria-label="Parameter Estimates">
+<caption aria-label="Parameter Estimates"></caption>
+<colgroup><col><col></colgroup><colgroup><col><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="7" scope="colgroup">Analysis of Maximum Likelihood Estimates</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Parameter</th>
+<th class="b header" scope="col"> &nbsp;</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Estimate</th>
+<th class="r b header" scope="col">Standard<br>Error</th>
+<th class="r b header" scope="col">Wald<br>Chi-Square</th>
+<th class="r b header" scope="col">Pr&nbsp;&gt;&nbsp;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Intercept</th>
+<th class="rowheader" scope="row">&nbsp;</th>
+<td class="r data">1</td>
+<td class="r data">1.7836</td>
+<td class="r data">0.7418</td>
+<td class="r data">5.7813</td>
+<td class="r data">0.0162</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban</th>
+<th class="rowheader" scope="row">Rural</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.5221</td>
+<td class="r data">0.2217</td>
+<td class="r data">5.5443</td>
+<td class="r data">0.0185</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Age</th>
+<th class="rowheader" scope="row">&nbsp;</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.00438</td>
+<td class="r data">0.0105</td>
+<td class="r data">0.1733</td>
+<td class="r data">0.6772</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance</th>
+<th class="rowheader" scope="row">Medicaid</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.5596</td>
+<td class="r data">0.2853</td>
+<td class="r data">3.8465</td>
+<td class="r data">0.0498</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance</th>
+<th class="rowheader" scope="row">Medicare</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.1582</td>
+<td class="r data">0.2599</td>
+<td class="r data">0.3707</td>
+<td class="r data">0.5426</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance</th>
+<th class="rowheader" scope="row">Uninsured</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.7248</td>
+<td class="r data">0.4762</td>
+<td class="r data">2.3168</td>
+<td class="r data">0.1280</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Annual_Wellness_Visi</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">0.4258</td>
+<td class="r data">0.2265</td>
+<td class="r data">3.5336</td>
+<td class="r data">0.0601</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">PCP_Assigned</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.3649</td>
+<td class="r data">0.3883</td>
+<td class="r data">0.8830</td>
+<td class="r data">0.3474</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Reminder_Sent</th>
+<th class="rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">0.3333</td>
+<td class="r data">0.2413</td>
+<td class="r data">1.9077</td>
+<td class="r data">0.1672</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">No_Show_History</th>
+<th class="rowheader" scope="row">&nbsp;</th>
+<td class="r data">1</td>
+<td class="r data" style="white-space: nowrap">-0.3018</td>
+<td class="r data">0.1379</td>
+<td class="r data">4.7888</td>
+<td class="r data">0.0286</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX34" aria-label="Odds Ratios">
+<h1 class="contentitem toc">Odds Ratios</h1>
+<table class="table" style="border-spacing: 0" aria-label="Odds Ratios">
+<caption aria-label="Odds Ratios"></caption>
+<colgroup><col></colgroup><colgroup><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Odds Ratio Estimates</th>
+</tr>
+<tr>
+<th class="b header" scope="col">Effect</th>
+<th class="r b header" scope="col">Point Estimate</th>
+<th class="c b header" colspan="2" scope="colgroup">95% Wald<br>Confidence Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Rural_Urban          Rural vs Urban</th>
+<td class="r data">0.593</td>
+<td class="r data">0.384</td>
+<td class="r data">0.916</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Age</th>
+<td class="r data">0.996</td>
+<td class="r data">0.975</td>
+<td class="r data">1.016</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance            Medicaid  vs Commercial</th>
+<td class="r data">0.571</td>
+<td class="r data">0.327</td>
+<td class="r data">1.000</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance            Medicare  vs Commercial</th>
+<td class="r data">0.854</td>
+<td class="r data">0.513</td>
+<td class="r data">1.421</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Insurance            Uninsured vs Commercial</th>
+<td class="r data">0.484</td>
+<td class="r data">0.191</td>
+<td class="r data">1.232</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Annual_Wellness_Visi Yes vs No</th>
+<td class="r data">1.531</td>
+<td class="r data">0.982</td>
+<td class="r data">2.386</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">PCP_Assigned         Yes vs No</th>
+<td class="r data">0.694</td>
+<td class="r data">0.324</td>
+<td class="r data">1.486</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Reminder_Sent        Yes vs No</th>
+<td class="r data">1.396</td>
+<td class="r data">0.870</td>
+<td class="r data">2.239</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">No_Show_History</th>
+<td class="r data">0.739</td>
+<td class="r data">0.564</td>
+<td class="r data">0.969</td>
+</tr>
+</tbody>
+</table>
+</article>
+<article id="IDX35" aria-label="Association Statistics">
+<h1 class="contentitem toc">Association Statistics</h1>
+<table class="table" style="border-spacing: 0" aria-label="Association Statistics">
+<caption aria-label="Association Statistics"></caption>
+<colgroup><col><col><col><col></colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Association of Predicted Probabilities and Observed Responses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="rowheader" scope="row">Percent Concordant</th>
+<td class="r data">63.9</td>
+<th class="rowheader" scope="row">Somers' D</th>
+<td class="r data">0.278</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Percent Discordant</th>
+<td class="r data">36.1</td>
+<th class="rowheader" scope="row">Gamma</th>
+<td class="r data">0.278</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Percent Tied</th>
+<td class="r data">0.0</td>
+<th class="rowheader" scope="row">Tau-a</th>
+<td class="r data">0.100</td>
+</tr>
+<tr>
+<th class="rowheader" scope="row">Pairs</th>
+<td class="r data">45076</td>
+<th class="rowheader" scope="row">c</th>
+<td class="r data">0.639</td>
+</tr>
+</tbody>
+</table>
+</article>
+</section>
+<p class="usertext">After adjustment for age, insurance type, annual wellness visit completion, PCP assignment, reminder status, and no-show history, rural residence remained significantly associated with lower screening completion. Rural patients demonstrated approximately 41 percent lower odds of being up-to-date on breast cancer screening compared with urban patients. (OR=0.593, 95&nbsp;CI: 0.384-0.916, p=0.0185).</p>
+<p class="usertext">No-show history was also significantly associated with screening completion (p=0.0286). Annual wellness visit completion approached statistical significance (p=0.0601).</p>
+<p class="usertext">Conclusion</p>
+<p class="usertext">Overall, rural patients were significantly less likely to be up-to-date on breast cancer screening than urban patients. This disparity remained significant after adjustment for demographic and healthcare utilization factors, suggesting that targeted interventions may be needed to improve screening rates among rural populations.</p>
+</div>
+
+
+</div>
+<p>
+</div>
+</body></html>
